@@ -1,1 +1,2 @@
-footer test
+# DISCLAIMER
+**Shitty Hypertext Markup Language** is ***NOT*** in an usable state right now please do ***NOT*** use it unless you are [me](https://github.com/Gottfrid-N), altough feel free to contribute if you are insane.
